@@ -1,0 +1,14 @@
+# dsh-coop-guide — 协作引导：虚拟指针 + 右上角引导卡。
+# 这些值就是插件默认配置；改完重启 Harness 生效。
+- insert:
+    - id: dsh-coop-guide
+      name: 'dsh-coop-guide'
+      config:
+        # 总开关：false 时四个工具仍然注册，但只返回 disabled，不弹任何窗口
+        enabled: true
+        # coop_guide 的默认等待上限（毫秒）；10 分钟
+        timeoutMs: 600000
+        # 目标红圈半径（物理像素）
+        radius: 34
+        # 是否把每次指示/引导写进 %LOCALAPPDATA%\dsh-coop-guide\audit.log
+        audit: true

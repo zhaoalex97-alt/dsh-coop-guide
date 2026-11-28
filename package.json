@@ -1,0 +1,58 @@
+{
+  "name": "dsh-coop-guide",
+  "version": "0.1.0",
+  "description": "Cooperative guidance for computer-use sessions: a visible virtual pointer and a non-activating step-by-step card hand work off to the human, then return the answer to the session.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "lib",
+    "helper",
+    "locale",
+    "icon.svg",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.5"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis-plugin",
+    "computer-use",
+    "cooperation",
+    "guide",
+    "pointer",
+    "wpf",
+    "windows"
+  ],
+  "author": "9j6m6h2v7j-ctrl",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9j6m6h2v7j-ctrl/dsh-coop-guide.git"
+  },
+  "homepage": "https://github.com/9j6m6h2v7j-ctrl/dsh-coop-guide#readme",
+  "bugs": {
+    "url": "https://github.com/9j6m6h2v7j-ctrl/dsh-coop-guide/issues"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "manifestVersion": 1
+  }
+}

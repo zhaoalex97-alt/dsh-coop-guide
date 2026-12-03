@@ -39,14 +39,14 @@
     "wpf",
     "windows"
   ],
-  "author": "9j6m6h2v7j-ctrl",
+  "author": "zhaoalex97-alt",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/9j6m6h2v7j-ctrl/dsh-coop-guide.git"
+    "url": "git+https://github.com/zhaoalex97-alt/dsh-coop-guide.git"
   },
-  "homepage": "https://github.com/9j6m6h2v7j-ctrl/dsh-coop-guide#readme",
+  "homepage": "https://github.com/zhaoalex97-alt/dsh-coop-guide#readme",
   "bugs": {
-    "url": "https://github.com/9j6m6h2v7j-ctrl/dsh-coop-guide/issues"
+    "url": "https://github.com/zhaoalex97-alt/dsh-coop-guide/issues"
   },
   "license": "MIT",
   "dsh": {

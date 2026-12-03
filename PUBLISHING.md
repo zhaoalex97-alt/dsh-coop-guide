@@ -2,18 +2,22 @@
 
 本仓库已在本机用 `plugin_manager` 本地目录安装验证过。下面是把 `dsh-coop-guide` 发布到 GitHub 和 npm 的步骤。
 
-> 当前机器状态：`git` 已安装（2.55.0），但 **gh / npm CLI 不在 PATH**，`git` 全局 `user.name` / `user.email` 未配置，也没有远端凭据。因此这次交付的是「可发布的仓库 + 命令清单」，尚未实际推送。
+> 当前状态：2026-12-03 已推送到 GitHub：<https://github.com/zhaoalex97-alt/dsh-coop-guide>（tag `v0.1.0`）。npm 尚未发布（本机没有 npm CLI）；需要时按第 2 节操作。
 
-## 1. GitHub 仓库
+## 1. GitHub 仓库（已完成）
 
 ```powershell
 cd C:\Users\huawei\OneDrive\文档\deepseek-harness\default-workspace\dsh-coop-guide
-
-# 仓库已初始化并提交（本地提交使用本仓库内的临时身份）
 git log --oneline -1
+git remote -v      # origin  git@github.com:zhaoalex97-alt/dsh-coop-guide.git
+git push           # 已推送 main 与 tag v0.1.0
+```
 
-# 在 GitHub 上新建空仓库 9j6m6h2v7j-ctrl/dsh-coop-guide（不要勾选 README）
-git remote add origin https://github.com/9j6m6h2v7j-ctrl/dsh-coop-guide.git
+如果在一台新机器上重新发布：
+
+```powershell
+# 在 GitHub 上新建空仓库 zhaoalex97-alt/dsh-coop-guide（不要勾选 README）
+git remote add origin https://github.com/zhaoalex97-alt/dsh-coop-guide.git
 git branch -M main
 git push -u origin main
 ```
@@ -21,7 +25,7 @@ git push -u origin main
 如果装了 `gh` 并登录过，可以一步完成：
 
 ```powershell
-gh repo create 9j6m6h2v7j-ctrl/dsh-coop-guide --public --source=. --remote=origin --push
+gh repo create zhaoalex97-alt/dsh-coop-guide --public --source=. --remote=origin --push
 ```
 
 ## 2. npm 包
@@ -41,7 +45,7 @@ npm pack --dry-run
 
 ```powershell
 plugin_manager install_bundle target="dsh-coop-guide"
-plugin_manager install_bundle target="github:9j6m6h2v7j-ctrl/dsh-coop-guide"
+plugin_manager install_bundle target="github:zhaoalex97-alt/dsh-coop-guide"
 ```
 
 ## 3. 发布前检查

@@ -62,7 +62,7 @@ plugin_manager install_bundle target="C:\Users\huawei\OneDrive\文档\deepseek-h
 
 ```text
 plugin_manager install_bundle target="dsh-coop-guide"
-plugin_manager install_bundle target="github:9j6m6h2v7j-ctrl/dsh-coop-guide"
+plugin_manager install_bundle target="github:zhaoalex97-alt/dsh-coop-guide"
 ```
 
 安装后 4 个 `coop_*` 工具进入工具表；重启 Harness 后仍然生效。
